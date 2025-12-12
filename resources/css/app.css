@@ -1,0 +1,94 @@
+@import 'tailwindcss';
+
+
+
+html, body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #eafaf1;
+    color: #222;
+}
+
+.card {
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(39, 174, 96, 0.08);
+    border: none;
+}
+
+.btn-primary {
+    background: #27ae60;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+.btn-primary:hover {
+    background: #219150;
+}
+
+.form-control {
+    border-radius: 8px;
+    font-size: 1rem;
+}
+.form-label {
+    font-weight: 500;
+}
+
+.card {
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(67, 206, 162, 0.10);
+    border: none;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #43cea2 0%, #185a9d 100%);
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+.btn-primary:hover {
+    background: #43cea2;
+}
+
+.form-control {
+    border-radius: 8px;
+    font-size: 1rem;
+}
+.form-label {
+    font-weight: 500;
+}
+
+.card {
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(44, 62, 80, 0.08);
+    border: none;
+}
+
+.btn-primary {
+    background: #4a90e2;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+.btn-primary:hover {
+    background: #357ab8;
+}
+
+.form-control {
+    border-radius: 8px;
+    font-size: 1rem;
+}
+.form-label {
+    font-weight: 500;
+}
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
